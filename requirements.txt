@@ -1,0 +1,8 @@
+
+playwright>=1.46.0
+selectolax>=0.3.21
+extruct>=0.16.0
+lxml>=5.2.2
+pydantic>=2.7.0
+orjson>=3.10.0
+openai>=1.35.0
